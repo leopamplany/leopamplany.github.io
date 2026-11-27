@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Leo Biji Pamplaniyil"
-  description: "Business intelligence and analytics: Power BI, Tableau, SQL, Databricks"
+  description: "Business analytics, data engineering and AI portfolio: Power BI, SQL, Python and Databricks."
   navbar:
     left:
       - href: index.qmd
@@ -24,7 +24,11 @@ website:
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
-    css: styles.css
+      light: [flatly, custom.scss]
+      dark: [darkly, custom.scss]
     toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    page-layout: article
+    grid:
+      body-width: 900px
