@@ -4,19 +4,17 @@ title: "About"
 
 Data professional with six years of experience across UK retail (Co&#8209;op) and Indian manufacturing (MRF Limited), delivering work across data analysis, business analysis, data engineering and data science, and currently advancing into AI engineering. MSc in Business Analytics and Decision Sciences, University of Leeds. Based in Bengaluru, India.
 
-## Areas of Expertise
-
 | Discipline | Experience and Impact |
 |---|---|
-| Data Analysis | Developed an enterprise Power BI platform serving 2,400+ retail locations; led root cause analysis that reduced waste variance from 9% to 5%. |
-| Business Analysis | Gathered stakeholder requirements, standardised KPI definitions across five business functions and trained 10+ stakeholders in self-service reporting. |
-| Data Engineering | Designed end-to-end ETL pipelines for real-time production KPI tracking; certified in Microsoft Fabric (DP-700) and Databricks. |
-| Data Science | Developed a weighted risk scoring model that improved detection accuracy from 71% to 93%; applied ARIMA forecasting, regression and NLP sentiment analysis in Distinction-graded MSc research. |
-| AI Engineering | Developing LLM agents and retrieval-augmented generation systems on governed enterprise data. |
+| Data Analysis | Enterprise Power BI reporting, root cause analysis and self-service analytics at national scale. |
+| Business Analysis | Requirements gathering, KPI standardisation and stakeholder enablement across multiple business functions. |
+| Data Engineering | End-to-end ETL pipelines and Databricks data integration; certified in Microsoft Fabric (DP-700). |
+| Data Science | Fraud risk scoring, ARIMA forecasting, regression and NLP sentiment analysis. |
+| AI Engineering | Agentic AI workflows in Databricks using LLM-based agents; developing retrieval-augmented generation systems. |
 
 ## Experience
 
-**Risk & Compliance Analyst** · Co-op, United Kingdom · 03/2025 – 02/2026
+**Senior Risk & Compliance Analyst** · Co-op, United Kingdom · 03/2025 – 02/2026
 
 - Designed a weighted fraud risk scoring model (Analytic Hierarchy Process) combining probability, value and recurrence signals from Salesforce CRM, Appriss Secure, MicroStrategy and IBM Cognos data; raised detection accuracy from 71% to 93% and reduced false positives from 18% to under 5%. The model was adopted as the team standard.
 - Engineered Databricks workflows in SQL and Python to ingest, cleanse and integrate multi-source transactional data, producing the analysis-ready datasets behind the risk scoring model and compliance reporting.
@@ -31,8 +29,6 @@ Data professional with six years of experience across UK retail (Co&#8209;op) an
 - Analysed operational data in SQL and Power BI to identify process inefficiencies, contributing to a 20% improvement in team productivity.
 - Standardised KPI definitions and reporting across five business functions, eliminating conflicting metrics and strengthening data governance.
 - Trained 10+ non-technical stakeholders to use dashboards and data in decision-making, reducing dependency on the central analytics team.
-
-**MSc and relocation** · 08/2022 – 12/2023
 
 **Executive Engineer (Analytics & Reporting)** · MRF Limited, India · 11/2018 – 08/2022
 
@@ -62,6 +58,8 @@ Data professional with six years of experience across UK retail (Co&#8209;op) an
 - **BTech, Mechanical Engineering**, TKM College of Engineering, India
 
 ## Certifications
+
+**Achieved**
 
 - Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 - Microsoft Certified: Fabric Data Engineer Associate (DP-700)
