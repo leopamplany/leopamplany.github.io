@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Leo Biji Pamplaniyil"
+  description: "Business intelligence and analytics: Power BI, Tableau, SQL, Databricks"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/leopamplany
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://linkedin.com/in/leopamplaniyil
+        aria-label: LinkedIn
+  page-footer:
+    center: "© 2026 Leo Biji Pamplaniyil · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: false

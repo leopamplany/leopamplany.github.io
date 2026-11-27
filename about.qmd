@@ -1,0 +1,57 @@
+---
+title: "About"
+---
+
+Business intelligence analyst with six years in retail and manufacturing. My work centres on self-service analytics, KPI standardisation, data quality and training the people who use the dashboards. MSc in Business Analytics, University of Leeds.
+
+Based in Kerala, India · open to relocation to Bangalore.
+
+## Experience
+
+**Senior Risk & Compliance Analyst** · Co-op, United Kingdom · 03/2025 – 02/2026
+
+- Built an enterprise Power BI platform covering 2,400+ retail locations, giving senior leadership self-service reporting.
+- Governed KPI frameworks and data quality checks on IBM Cognos data; store-level root cause analysis cut waste variance from 9% to 5%.
+- Weighted risk scoring model combining Salesforce, MicroStrategy and Cognos data: detection accuracy up from 71% to 93%, false positives down from 18% to under 5%.
+- £1.95M in risk exposure identified (£150K direct loss avoided); 25% less manual reporting through Power Automate.
+
+**Analytics Team Leader** · Co-op, United Kingdom · 12/2023 – 02/2025
+
+- SQL and Power BI analysis behind a 20% productivity improvement.
+- Standardised KPI definitions across five business functions; trained 10+ non-technical stakeholders on self-service dashboards.
+
+**MSc and relocation** · 08/2022 – 12/2023
+
+**Executive Engineer (Analytics & Reporting)** · MRF Limited, India · 11/2018 – 08/2022
+
+- MES and production data analysis that contributed to $3.8M in annual scrap savings.
+- End-to-end ETL pipelines for real-time KPI tracking across production lines.
+- Power BI reports built with SQL, Power Query and R removed 25% of manual reporting effort.
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| BI & visualisation | Power BI (DAX, Power Query, data modelling), Tableau, Looker Studio, IBM Cognos, MicroStrategy, Excel |
+| Data & SQL | SQL (advanced), Python, R, ETL pipelines, data validation and reconciliation |
+| Cloud & platforms | Databricks, Microsoft Fabric / Azure, GCP BigQuery, lakehouse and medallion architecture |
+| Automation | Power Automate, Power Apps, VBA |
+| Analysis | Regression, hypothesis testing, ARIMA forecasting, root cause analysis, AHP scoring |
+| Governance | Data quality frameworks, KPI standardisation, GDPR, audit trails |
+
+## Education
+
+- **MSc, Business Analytics and Decision Sciences**, University of Leeds, UK. Dissertation on risk management in US banking during COVID-19 (Distinction).
+- **BTech, Mechanical Engineering**, TKM College of Engineering, India
+
+## Certifications
+
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- Microsoft Certified: Fabric Data Engineer Associate (DP-700)
+- Databricks Certified Data Analyst Associate
+- Google Analytics Certification
+- Microsoft Office Specialist: Excel Associate (Office 2019)
+
+## Contact
+
+[Email](mailto:leopamplany@gmail.com) · [LinkedIn](https://linkedin.com/in/leopamplaniyil)

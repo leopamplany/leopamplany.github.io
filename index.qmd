@@ -1,0 +1,34 @@
+---
+title: "Leo Biji Pamplaniyil"
+subtitle: "Business Intelligence & Analytics · Power BI · Tableau · SQL · Databricks"
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/leopamplaniyil
+    - icon: github
+      text: GitHub
+      href: https://github.com/leopamplany
+    - icon: envelope
+      text: Email
+      href: mailto:leopamplany@gmail.com
+---
+
+I turn operational data into decisions that save money. I've spent six years building Power BI platforms, SQL reporting and ETL pipelines in UK retail (Co-op) and Indian manufacturing (MRF Limited).
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+**$3.8M**<br>annual savings from scrap reduction at MRF
+:::
+::: {.g-col-12 .g-col-md-4}
+**9% → 5%**<br>waste variance across 2,400+ Co-op stores
+:::
+::: {.g-col-12 .g-col-md-4}
+**71% → 93%**<br>risk detection accuracy, with false positives cut from 18% to under 5%
+:::
+:::
+
+This site collects hands-on projects in **SQL, Python, R, Power BI and Tableau** for data analyst, business analyst, data engineer and data scientist work, plus an AI lab of projects in progress.
+
+*Projects are on the way.*
