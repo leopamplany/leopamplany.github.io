@@ -18,13 +18,13 @@ about:
 I work across the full data lifecycle, from gathering business requirements to delivering the insight that settles a decision. Over six years in UK retail (Co&#8209;op) and Indian manufacturing (MRF Limited), I have built data pipelines in Databricks and Microsoft Fabric, developed machine learning and forecasting models, and designed Power BI dashboards that senior leaders rely on. I have also worked closely with stakeholders to define KPIs across five business functions, led root cause analyses that cut waste variance from 9% to 5%, and delivered $3.8M in annual savings. I am now building LLM agents and retrieval systems on governed data.
 
 ::: {.grid}
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-4 .metric}
 **$3.8M**<br>Annual savings from scrap reduction at MRF
 :::
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-4 .metric}
 **9% → 5%**<br>Waste variance across 2,400+ Co-op stores
 :::
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-4 .metric}
 **71% → 93%**<br>Risk detection accuracy, with false positives cut from 18% to under 5%
 :::
 :::
