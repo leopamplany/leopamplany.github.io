@@ -1,6 +1,6 @@
 ---
 title: "Leo Biji Pamplaniyil"
-subtitle: "Business & Data Analytics · Data Engineering · AI | Power BI · SQL · Python · R · Databricks"
+subtitle: "Business & Data Analytics · Data Engineering · AI | Power BI · SQL · Python · Databricks"
 about:
   template: jolla
   links:
