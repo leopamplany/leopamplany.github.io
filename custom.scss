@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, sans-serif;
+$primary: #1F4E79;
+$link-color: #1F4E79;
+
+/*-- scss:rules --*/
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+
+.metric {
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+}
+.metric strong { display: block; font-size: 1.8rem; color: $primary; }
+
+table { font-size: 0.95rem; }
