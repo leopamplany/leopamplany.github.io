@@ -2,42 +2,59 @@
 title: "About"
 ---
 
-Business intelligence analyst with six years in retail and manufacturing. My work centres on self-service analytics, KPI standardisation, data quality and training the people who use the dashboards. MSc in Business Analytics, University of Leeds.
+Data professional with six years of experience across UK retail (Co&#8209;op) and Indian manufacturing (MRF Limited), delivering work across data analysis, business analysis, data engineering and data science, and currently advancing into AI engineering. MSc in Business Analytics and Decision Sciences, University of Leeds. Based in Bengaluru, India.
 
-Based in Kerala, India · open to relocation to Bangalore.
+## Areas of Expertise
+
+| Discipline | Experience and Impact |
+|---|---|
+| Data Analysis | Developed an enterprise Power BI platform serving 2,400+ retail locations; led root cause analysis that reduced waste variance from 9% to 5%. |
+| Business Analysis | Gathered stakeholder requirements, standardised KPI definitions across five business functions and trained 10+ stakeholders in self-service reporting. |
+| Data Engineering | Designed end-to-end ETL pipelines for real-time production KPI tracking; certified in Microsoft Fabric (DP-700) and Databricks. |
+| Data Science | Developed a weighted risk scoring model that improved detection accuracy from 71% to 93%; applied ARIMA forecasting, regression and NLP sentiment analysis in Distinction-graded MSc research. |
+| AI Engineering | Developing LLM agents and retrieval-augmented generation systems on governed enterprise data. |
 
 ## Experience
 
-**Senior Risk & Compliance Analyst** · Co-op, United Kingdom · 03/2025 – 02/2026
+**Risk & Compliance Analyst** · Co-op, United Kingdom · 03/2025 – 02/2026
 
-- Built an enterprise Power BI platform covering 2,400+ retail locations, giving senior leadership self-service reporting.
-- Governed KPI frameworks and data quality checks on IBM Cognos data; store-level root cause analysis cut waste variance from 9% to 5%.
-- Weighted risk scoring model combining Salesforce, MicroStrategy and Cognos data: detection accuracy up from 71% to 93%, false positives down from 18% to under 5%.
-- £1.95M in risk exposure identified (£150K direct loss avoided); 25% less manual reporting through Power Automate.
+- Designed a weighted fraud risk scoring model (Analytic Hierarchy Process) combining probability, value and recurrence signals from Salesforce CRM, Appriss Secure, MicroStrategy and IBM Cognos data; raised detection accuracy from 71% to 93% and reduced false positives from 18% to under 5%. The model was adopted as the team standard.
+- Engineered Databricks workflows in SQL and Python to ingest, cleanse and integrate multi-source transactional data, producing the analysis-ready datasets behind the risk scoring model and compliance reporting.
+- Built agentic AI workflows in Databricks, using LLM-based agents to process store incident reports and map shoplifting incidents across locations for the risk team.
+- Identified £1.95M in fraud and risk exposure, including £150K in direct loss avoided, through risk prioritisation, root cause analysis and case escalation.
+- Developed an enterprise Power BI reporting platform covering 2,400+ locations, giving senior leadership self-service access and replacing manual data requests.
+- Established governed compliance KPI frameworks and data quality matrices; led store-level root cause analysis that reduced waste variance from 9% to 5% across 2,400+ stores.
+- Automated recurring compliance reporting with Power Automate, reducing manual effort by 25% while maintaining full GDPR audit trails.
 
 **Analytics Team Leader** · Co-op, United Kingdom · 12/2023 – 02/2025
 
-- SQL and Power BI analysis behind a 20% productivity improvement.
-- Standardised KPI definitions across five business functions; trained 10+ non-technical stakeholders on self-service dashboards.
+- Analysed operational data in SQL and Power BI to identify process inefficiencies, contributing to a 20% improvement in team productivity.
+- Standardised KPI definitions and reporting across five business functions, eliminating conflicting metrics and strengthening data governance.
+- Trained 10+ non-technical stakeholders to use dashboards and data in decision-making, reducing dependency on the central analytics team.
 
 **MSc and relocation** · 08/2022 – 12/2023
 
 **Executive Engineer (Analytics & Reporting)** · MRF Limited, India · 11/2018 – 08/2022
 
-- MES and production data analysis that contributed to $3.8M in annual scrap savings.
-- End-to-end ETL pipelines for real-time KPI tracking across production lines.
-- Power BI reports built with SQL, Power Query and R removed 25% of manual reporting effort.
+- Conducted statistical product and process analytics on large-scale MES and production datasets to identify scrap reduction opportunities, contributing to $3.8M in annual cost savings.
+- Engineered end-to-end ETL pipelines, covering ingestion, transformation and visualisation, for real-time KPI tracking across multiple production lines.
+- Developed reporting solutions in SQL, Power Query and R, eliminating 25% of manual reporting effort across engineering and operations.
+- Built VBA tools to standardise MES data extraction, reducing manual processing by 30%.
+- Digitised legacy manual reporting through Agile delivery, improving performance tracking efficiency by 20%.
 
 ## Skills
 
-| Area | Tools |
+| Area | Tools and Techniques |
 |---|---|
-| BI & visualisation | Power BI (DAX, Power Query, data modelling), Tableau, Looker Studio, IBM Cognos, MicroStrategy, Excel |
-| Data & SQL | SQL (advanced), Python, R, ETL pipelines, data validation and reconciliation |
-| Cloud & platforms | Databricks, Microsoft Fabric / Azure, GCP BigQuery, lakehouse and medallion architecture |
+| Business Intelligence & Visualisation | Power BI (DAX, Power Query, data modelling, row-level reporting), Tableau, Looker Studio, IBM Cognos, MicroStrategy, Excel (advanced) |
+| Data Engineering | SQL (advanced), Python, R, Databricks, Microsoft Fabric, Azure, GCP BigQuery, ETL pipelines, lakehouse and medallion architecture, data validation and reconciliation |
+| Data Science & Statistical Analysis | Regression, hypothesis testing, ARIMA forecasting, Value at Risk (VaR) modelling, NLP sentiment analysis, weighted risk scoring (Analytic Hierarchy Process), root cause analysis |
+| AI Engineering | Agentic AI workflows in Databricks, LLM-based agents for document processing |
+| Business Analysis | Requirements gathering, KPI design and standardisation, stakeholder training, funnel and segmentation analysis |
 | Automation | Power Automate, Power Apps, VBA |
-| Analysis | Regression, hypothesis testing, ARIMA forecasting, root cause analysis, AHP scoring |
-| Governance | Data quality frameworks, KPI standardisation, GDPR, audit trails |
+| Governance & Compliance | Data quality frameworks, GDPR, audit trails |
+| Data Sources & Systems | Salesforce CRM, Appriss Secure, MES, Google Analytics 4 |
+
 
 ## Education
 
@@ -51,6 +68,11 @@ Based in Kerala, India · open to relocation to Bangalore.
 - Databricks Certified Data Analyst Associate
 - Google Analytics Certification
 - Microsoft Office Specialist: Excel Associate (Office 2019)
+
+**In Progress**
+
+- Microsoft Certified: Azure Databricks Data Engineer Associate (Exam DP-750: Implementing Data Engineering Solutions Using Azure Databricks)
+- Microsoft Certified: Azure AI Apps and Agents Developer Associate (Exam AI-103: Developing AI Apps and Agents on Azure)
 
 ## Contact
 
